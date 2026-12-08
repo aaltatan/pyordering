@@ -4,7 +4,7 @@ site_url: https://aaltatan.github.io/pyordering/
 repo_url: https://github.com/aaltatan/pyordering
 repo_name: aaltatan/pyordering
 edit_uri: edit/main/docs/
-copyright: GPL-3.0-only
+copyright: MIT
 
 theme:
   name: material

@@ -541,4 +541,4 @@ Exceptions, all subclasses of `PyorderingError`: `InvalidKeyError` (bad key func
 
 ## License
 
-GPL-3.0-only.
+MIT. See [LICENSE](LICENSE).
