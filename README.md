@@ -1,5 +1,7 @@
 # pyordering
 
+![pyordering banner](https://raw.githubusercontent.com/aaltatan/pyordering/main/.github/social-preview.png)
+
 **Documentation: <https://aaltatan.github.io/pyordering/>**
 
 Sort orders as composable values. `~stars() >> price() >> name()` is an `Ordering`: keys
