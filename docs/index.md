@@ -1,3 +1,7 @@
+---
+title: Dynamic sorting for Python, SQLAlchemy and Django, from JSON
+---
+
 # pyordering
 
 **Sort orders as small, composable values.**
